@@ -1571,6 +1571,25 @@
   .q-concl .qp-fill   { background: var(--neon-green); box-shadow: 0 0 6px var(--neon-green); }
   .q-pendente .qp-fill { background: #555; }
   .qp-val { font-family: var(--font-pixel); font-size: 0.42rem; color: var(--text-dim); white-space: nowrap; }
+  .past-portfolios { margin-top: 1.4rem; padding-top: 1rem; border-top: 2px dashed rgba(255,234,0,0.35); }
+  .past-title { font-family: var(--font-pixel); font-size: 0.6rem; color: var(--neon-gold); text-shadow: 0 0 8px var(--neon-gold); margin-bottom: 0.3rem; }
+  .past-sub { font-size: 1.1rem; color: #cfb59b; margin-bottom: 0.9rem; }
+  .past-btns { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 0.8rem; }
+  .past-btn {
+    display: flex; flex-direction: column; align-items: center; gap: 0.45rem; text-align: center;
+    padding: 1rem 0.8rem; text-decoration: none; color: #fff;
+    background: linear-gradient(180deg, rgba(40,20,8,0.55), rgba(18,8,3,0.8));
+    border: 2px solid var(--neon-gold); box-shadow: 4px 4px 0 #3a1a05;
+    transition: all 0.2s;
+  }
+  .past-btn:nth-child(2) { border-color: var(--neon-cyan); }
+  .past-btn:hover { transform: translate(-2px,-2px); box-shadow: 6px 6px 0 #3a1a05, 0 0 16px var(--neon-gold); }
+  .past-btn:nth-child(2):hover { box-shadow: 6px 6px 0 #3a1a05, 0 0 16px var(--neon-cyan); }
+  .past-btn .pb-icon { font-size: 1.6rem; }
+  .past-btn .pb-name { font-family: var(--font-pixel); font-size: 0.5rem; line-height: 1.5; }
+  .past-btn .pb-go { font-family: var(--font-pixel); font-size: 0.4rem; color: var(--neon-gold); }
+  .past-btn:nth-child(2) .pb-go { color: var(--neon-cyan); }
+
 
   /* Tags */
   .tags { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1rem; }
@@ -2735,16 +2754,19 @@
               <div class="rpg-tab-panel" id="tab-lore">
                 <div class="lore-scroll">
                   <span class="lore-chapter">★ CAPÍTULO I: ORIGEM</span>
-                  <p>Nascido nas terras digitais de <strong>Minas do Código</strong>, <em>Kaiky</em> deu seus primeiros passos num mundo repleto de terminais piscantes e páginas em branco. Seu destino foi selado quando abriu o primeiro editor de texto e digitou &lt;html&gt; pela primeira vez.</p>
+                  <p>Eu me chamo <strong>Kaiky Castro Socorro</strong>, tenho <em>17 anos</em> e nasci em 31 de janeiro de 2009, em <strong>Florianópolis</strong>, cidade onde vivo atualmente.</p>
 
                   <span class="lore-chapter">★ CAPÍTULO II: O TREINO</span>
-                  <p>Anos de treinamento nas Masmorras de <em>CSS</em>, derrotando o temido Dragão do <strong>Box Model</strong> e sobrevivendo às armadilhas do <em>Overflow</em>. Dominou a arte do <strong>JavaScript</strong> ao decifrar pergaminhos antigos de algoritmos e estruturas de dados.</p>
+                  <p>Estou na <strong>terceira série do ensino médio</strong>. Gosto muito de <em>exatas</em> e não sou muito bom em humanas, por isso escolhi o <strong>curso técnico</strong> do colégio <em>SESI SENAI</em>. Minha escola antiga era o Colégio Dinâmica.</p>
 
                   <span class="lore-chapter">★ CAPÍTULO III: A JORNADA</span>
-                  <p>Apaixonado por <strong>tecnologia</strong>, <em>jogos</em> e <strong>lógica</strong>, percorre a grande jornada do desenvolvimento — coletando relíquias de experiência e construindo portais entre mundos digitais. O Boss Final ainda aguarda...</p>
+                  <p>Gosto de <strong>esportes</strong>. Trabalho em uma <em>loja de roupas</em> especializada em itens de praia e surf. Também já trabalhei como <strong>recepcionista</strong>, agendando horários e mexendo com o marketing.</p>
 
-                  <span class="lore-chapter">★ CAPÍTULO IV: A PROFECIA</span>
-                  <p>Os Oráculos prevêm que <em>Kaiky</em> conquistará os reinos do <strong>Fullstack</strong> e criará mundos inteiros com código. A jornada continua, e cada commit é um passo em direção à lenda!</p>
+                  <span class="lore-chapter">★ CAPÍTULO IV: A GUILDA</span>
+                  <p>Em casa moram meu pai, minha madrasta, minha meia-irmã, minha avó, meu avô e dois gatinhos. Meu tio e meu primo de 9 anos também são muito presentes: sempre aparecem em casa e ajudam em tudo quando precisamos.</p>
+
+                  <span class="lore-chapter">★ CAPÍTULO V: ATRIBUTOS</span>
+                  <p>Meu maior defeito é que às vezes foco demais na rotina e esqueço de tirar um tempo para mim. Em compensação, sou <strong>muito sociável</strong>, trabalho bem em grupo, me relaciono muito bem com as pessoas e tenho facilidade para me comunicar.</p>
                 </div>
               </div>
               <!-- /LORE -->
@@ -2861,6 +2883,22 @@
                       <div class="qp-bg"><div class="qp-fill" style="width:5%"></div></div>
                       <span class="qp-val">5%</span>
                     </div>
+                  </div>
+                </div>
+                <div class="past-portfolios">
+                  <div class="past-title">🗺️ PORTFÓLIOS ANTERIORES</div>
+                  <div class="past-sub">Mapas já explorados: veja as versões anteriores do meu portfólio.</div>
+                  <div class="past-btns">
+                    <a class="past-btn" href="https://www.canva.com/design/DAF89Cuikis/ZIv6AaIYnr9XyAU_3lUYQw/edit" target="_blank" rel="noopener" onclick="if(this.getAttribute('href')==='#'){event.preventDefault();alert('Link ainda não adicionado.');}">
+                      <span class="pb-icon">📜</span>
+                      <span class="pb-name">PORTFÓLIO 1</span>
+                      <span class="pb-go">▶ ABRIR</span>
+                    </a>
+                    <a class="past-btn" href="https://sites.google.com/estudante.sesisenai.org.br/portifolio-2025/in%C3%ADcio?authuser=0" target="_blank" rel="noopener" onclick="if(this.getAttribute('href')==='#'){event.preventDefault();alert('Link ainda não adicionado.');}">
+                      <span class="pb-icon">📜</span>
+                      <span class="pb-name">PORTFÓLIO 2</span>
+                      <span class="pb-go">▶ ABRIR</span>
+                    </a>
                   </div>
                 </div>
               </div>
@@ -4039,45 +4077,42 @@ const materiasPorTrimestre = {
     {
       titulo: 'Línguas', genero: 'RPG DE DIÁLOGO', missao: 'Dominar leitura, escrita e comunicação em português e outros idiomas.', cor: 'var(--neon-cyan)',
       atividades: [
-        { titulo: 'Redação Dissertativa', descricao: 'Produção de texto argumentativo sobre tecnologia na educação.', link: '#' },
-        { titulo: 'Interpretação de Texto', descricao: 'Leitura crítica de um conto e resolução de questões.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Apresentação A Paixão de GH', descricao: 'Fizemos uma apresentação sobre o livro "A Paixão Segundo G.H". Ficamos responsáveis em apresentar a parte de Fisiologia e Neurociência. Habilidades desenvolvidas: H15.', link: 'https://www.canva.com/design/DAHGHVCDgGg/r-gsORPA9LTLjKG3ifxD5A/edit' },
+        { titulo: 'Atividade Jogo Romantismo 3° Geração', descricao: 'Fizemos um jogo sobre o Romantismo na terceira geração, era um quiz com diversas perguntas sobre o tema. Habilidades desenvolvidas: H4H22.', link: 'https://wordwall.net/pt/resource/108608948/romantismo-3-gera%C3%A7%C3%A3o' }
       ]
     },
     {
       titulo: 'Matemática', genero: 'PUZZLE LÓGICO', missao: 'Resolver desafios lógicos e cálculos que sustentam todo raciocínio.', cor: 'var(--neon-gold)',
       atividades: [
-        { titulo: 'Lista de Exercícios: Funções', descricao: 'Resolução de problemas envolvendo funções do 1º grau.', link: '#' },
-        { titulo: 'Avaliação Diagnóstica', descricao: 'Prova inicial revisando conjuntos numéricos e operações básicas.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Jogo de Matemática - Probabilidade', descricao: 'Fizemos um jogo de tabuleiro baseado no princípio da contagem matemática para jogar o jogo. Foi legal e divertido. Habilidades desenvolvidas: C5H30H31.', link: 'https://www.canva.com/design/DAHGRPFKv8g/OVbr4XUaSD-LuLUVbTsd8A/view?utm_content=DAHGRPFKv8g&utm_campaign=designshare&utm_medium=link&utm_source=viewer#1' },
+        { titulo: 'Atividade Filme Quebrando a Banca', descricao: 'Assisti ao filme Quebrando a Banca e fiz as atividades para entender como usar a probabilidade em situações reais. Fiz isso para ver que a matemática ajuda a prever resultados e não depende só de sorte. Aprendi a calcular chances e estratégias em eventos aleatórios. Habilidades desenvolvidas: H31H32.', link: 'https://docs.google.com/document/d/1u21khwzxif0Zv53bEFnVGnh-eRd8jd0B6or1shAmhLY/edit?tab=t.0#heading=h.rwimg63y7kkl' }
       ]
     },
     {
       titulo: 'Natureza', genero: 'EXPLORAÇÃO', missao: 'Investigar fenômenos físicos, químicos e biológicos do mundo real.', cor: 'var(--neon-green)',
       atividades: [
-        { titulo: 'Relatório de Experimento', descricao: 'Registro de uma reação química observada em laboratório.', link: '#' },
-        { titulo: 'Estudo da Célula', descricao: 'Atividade prática com microscópio sobre estrutura celular.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Apresentação Dependência Energética', descricao: 'Fizemos uma apresentação no Canva sobre dependência energética, focando nas guerras por petróleo e no impacto do preço do barril na economia. Fizemos isso para entender por que o controle desse recurso gera tanta briga e faz tudo subir de preço no mundo. Habilidades desenvolvidas: H1H9H11.', link: 'https://www.canva.com/design/DAHFMSRzxvI/uSB0NoseQLfy0Fu3AoxkYA/view?utlId=h18974436ad#1' },
+        { titulo: 'Atividade Meme Evolucionista', descricao: 'Fiz um meme sobre evolucionismo, mostrando a evolução do ser humano e até onde chegamos (era tecnológica). Habilidades desenvolvidas: C3H15H18.', link: 'https://www.canva.com/design/DAHCJR5ByBI/z9i_PvScXHAeT1h0YK94-w/edit' },
+        { titulo: 'Atividade Relatório Eletrização por Atrito', descricao: 'Fizemos um relatório sobre eletrização por atrito de acordo com o experimento apresentado, respondemos as perguntas. Habilidades desenvolvidas: C1C2H1H7H9H11H12.', link: 'https://docs.google.com/document/d/1rmfOK2ehsCS2Bx8kVsjiOcBQiVeHM4qsx40JWjwbp0o/edit?tab=t.0' }
       ]
     },
     {
       titulo: 'Humanas', genero: 'LORE & HISTÓRIA', missao: 'Compreender história, geografia e cultura que moldam a sociedade.', cor: 'var(--neon-magenta)',
       atividades: [
-        { titulo: 'Linha do Tempo Histórica', descricao: 'Construção de uma linha do tempo sobre civilizações antigas.', link: '#' },
-        { titulo: 'Mapa Mundi Comentado', descricao: 'Localização e análise de regiões geográficas estudadas.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Mapa 2° Revolução Industrial', descricao: 'Fizemos um mapa com uma linha do tempo sobre ferrovias e indústrias no século XIX para entender como a tecnologia impulsionou o Neocolonialismo e a Paz Armada.', link: 'https://padlet.com/arthur_macucci/2-revolucao-industrial-9667j6satt0suyns' },
+        { titulo: 'Atividade Cartaz Soviético', descricao: 'Tivemos que achar uma propaganda soviética da época e fazer uma análise sobre a propaganda, o que ela significa e os elementos que caracterizavam como uma propaganda soviética.', link: 'https://www.canva.com/design/DAHHG0N0_wE/Z0arSH1o5xWAauFLPdXbBw/edit' },
+        { titulo: 'Atividade Jornal Europeu', descricao: 'Criamos uma capa de jornal antiga no Canva sobre a Grande Guerra e a Revolução Russa. Escrevemos matérias autorais para entender como o ponto de vista de cada país mudava as notícias da época. Aprendemos a pesquisar fontes reais e a lidar com o design de jornais antigos. Habilidades desenvolvidas: C3C6H15H16H20H39.', link: 'https://docs.google.com/document/d/1x85XgXAdv--nrJ9S_KhASQprdpfGozuBD_6QuVpaCXU/edit?tab=t.0' }
       ]
     },
     {
-      titulo: 'Desenvolvimento de Sistemas', genero: 'BUILDER / ARQUITETURA', missao: 'Projetar e estruturar sistemas completos, do banco de dados à interface.', cor: 'var(--neon-blue)',
+      titulo: 'Banco de Dados', genero: 'BUILDER / ARQUITETURA', missao: 'Projetar e estruturar sistemas completos, do banco de dados à interface.', cor: 'var(--neon-blue)',
       atividades: [
-        { titulo: 'Levantamento de Requisitos', descricao: 'Documento inicial descrevendo as necessidades de um sistema fictício.', link: '#' },
-        { titulo: 'Fluxograma do Processo', descricao: 'Diagrama representando o fluxo de um cadastro simples.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Banco de Dados', descricao: 'S.A de banco de dados, criamos um banco de dados de uma biblioteca, fizemos a documentação do nosso banco e os diagramas correspondentes.', link: 'https://docs.google.com/document/d/1gzI0UQuWf32Y8dzxBn_4aRJylKVVeNpYXZIMhA2UYw8/edit?tab=t.0' },
+        { titulo: 'Desenvolvimento de Sistemas', descricao: 'Lean Canvas do Grand Prix, sobre o tema Cibersegurança e Ética Digital.', link: 'https://www.canva.com/design/DAHG8nWEnUQ/q28TLw5CFpNGc6hx4I_12g/edit' }
       ]
     },
     {
-      titulo: 'Programação', genero: 'ACTION / CODE', missao: 'Escrever a lógica que dá vida aos jogos e às aplicações.', cor: 'var(--neon-cyan)',
+      titulo: 'Internet das Coisas', genero: 'ACTION / CODE', missao: 'Escrever a lógica que dá vida aos jogos e às aplicações.', cor: 'var(--neon-cyan)',
       atividades: [
         { titulo: 'Lógica de Programação', descricao: 'Exercícios com variáveis, condicionais e laços de repetição.', link: '#' },
         { titulo: 'Primeiro Algoritmo', descricao: 'Criação de um pseudocódigo para resolver um problema simples.', link: '#' },
@@ -4089,49 +4124,45 @@ const materiasPorTrimestre = {
     {
       titulo: 'Línguas', genero: 'RPG DE DIÁLOGO', missao: 'Ampliar vocabulário e argumentação em diferentes gêneros textuais.', cor: 'var(--neon-cyan)',
       atividades: [
-        { titulo: 'Seminário de Literatura', descricao: 'Apresentação sobre uma obra literária escolhida em grupo.', link: '#' },
-        { titulo: 'Produção de Artigo de Opinião', descricao: 'Texto opinativo sobre um tema atual relevante.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Nota Redação RED1000', descricao: 'Nota da redação realizada. Habilidades desenvolvidas: H22.', link: 'https://docs.google.com/document/d/1JOMUkb6uSKJ2P38UFWX0ASTPLe1z_RUOC-oQ974UdVE/edit?usp=sharing' },
+        { titulo: 'Atividade em Inglês', descricao: 'Fizemos uma atividade em inglês sobre nosso artista, música e filme preferidos. Habilidades desenvolvidas: H25.', link: 'https://docs.google.com/document/d/1goxCAji1q3M7R5R-yZDXWb3BResp9vHEFjlBcbcKvVU/edit?usp=sharing' },
+        { titulo: 'Videomanifesto', descricao: 'Fizemos um videomanifesto sobre o vício em dispositivos eletrônicos, principalmente o celular. Habilidades desenvolvidas: H3H24.', link: 'https://www.canva.com/design/DAHKz9UhmqA/ikxHlmqU3lR7plWTldDWeA/edit' }
       ]
     },
     {
       titulo: 'Matemática', genero: 'PUZZLE LÓGICO', missao: 'Aplicar funções e geometria em situações-problema.', cor: 'var(--neon-gold)',
       atividades: [
-        { titulo: 'Desafio de Geometria', descricao: 'Cálculo de áreas e volumes de figuras compostas.', link: '#' },
-        { titulo: 'Funções Quadráticas', descricao: 'Construção de gráficos e análise de vértices e raízes.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Preferências Esportivas - Estatística', descricao: 'Fizemos uma pesquisa e em seguida uma apresentação sobre as estatísticas das pessoas em relação a esportes. Habilidades desenvolvidas: H27H28H29.', link: 'http://docs.google.com/presentation/d/1rREX9BloXaQg8J69-0kBGIRTXE88VCCyV6NTJ4jpk6U/edit?usp=sharing' }
       ]
     },
     {
       titulo: 'Natureza', genero: 'EXPLORAÇÃO', missao: 'Relacionar conceitos de física e ecologia ao cotidiano.', cor: 'var(--neon-green)',
       atividades: [
-        { titulo: 'Projeto de Ecologia', descricao: 'Estudo sobre um ecossistema local e seus impactos ambientais.', link: '#' },
-        { titulo: 'Experimento de Física', descricao: 'Demonstração prática das leis de Newton em sala.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Cartilha Eletricidade e Corpo Humano', descricao: 'Fizemos uma pesquisa e em seguida uma cartilha sobre eletricidade e o corpo humano. Habilidades desenvolvidas: C1C2C4H3H4H12H23.', link: 'https://docs.google.com/document/d/1w6G4BdY_rtPLmYYUEUk776VbUDcj2D3LvuewptekDHE/edit?tab=t.0' },
+        { titulo: 'Mural Interativo', descricao: 'Fizemos uma pesquisa sobre saúde pública e realizamos um mural. Habilidades desenvolvidas: C2C3C4H11H15H18H23.', link: 'https://docs.google.com/document/d/1d85OUK5dJ0HebhS0JosBrVXMX2jJ-oQp70-NgXwuwgA/edit?usp=sharing' },
+        { titulo: 'Seminário sobre Estequiometria', descricao: 'Fizemos uma apresentação sobre a estequiometria na indústria. Habilidades desenvolvidas: C2H6H7H9.', link: 'https://www.canva.com/design/DAHNSlNZFrs/8AQvUMXXnDcsgZ_B4yZq5Q/view?utm_content=DAHNSlNZFrs&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h2a4c4af217' }
       ]
     },
     {
       titulo: 'Humanas', genero: 'LORE & HISTÓRIA', missao: 'Discutir criticamente eventos históricos e questões sociais.', cor: 'var(--neon-magenta)',
       atividades: [
-        { titulo: 'Debate: Sociedade e Cultura', descricao: 'Discussão em grupo sobre um tema atual de relevância social.', link: '#' },
-        { titulo: 'Análise de Fontes Históricas', descricao: 'Interpretação de documentos e imagens de um período estudado.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Apresentação sobre o Poder da Indústria da Música', descricao: 'Fizemos uma pesquisa e em seguida uma apresentação sobre o poder da indústria da música. Adotamos um posicionamento crítico em relação ao tema. Habilidades desenvolvidas: H30H39H40.', link: 'https://www.canva.com/design/DAHS1K3PF0E/RYfcsARBcmU-oodE7uT7IA/view?utm_content=DAHS1K3PF0E&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=hff8015458e' },
+        { titulo: 'Apresentação sobre a Desumanização e o Racismo Estruturado', descricao: 'Fizemos uma pesquisa e em seguida uma apresentação sobre a Desumanização e o Racismo Estruturado.', link: 'https://docs.google.com/presentation/d/1cAI9oFZnDUp-pueNZgAW0A0zDmaQonhOk0uFxIsH1PU/edit?slide=id.p1#slide=id.p1' },
+        { titulo: 'Apresentação Cinema e Totalitarismo', descricao: 'Fizemos uma pesquisa e em seguida uma apresentação sobre o totalitarismo presente no cinema, mostrando aonde ele se manifesta. Habilidades desenvolvidas: H10H22H26.', link: 'https://www.canva.com/design/DAHKO4cA0rg/cpHxYMSHJtWwg1YF87VqAg/edit' }
       ]
     },
     {
-      titulo: 'Desenvolvimento de Sistemas', genero: 'BUILDER / ARQUITETURA', missao: 'Modelar dados e prototipar interfaces de sistemas.', cor: 'var(--neon-blue)',
+      titulo: 'Programação de Apps e DS', genero: 'BUILDER / ARQUITETURA', missao: 'Modelar dados e prototipar interfaces de sistemas.', cor: 'var(--neon-blue)',
       atividades: [
-        { titulo: 'Modelagem de Banco de Dados', descricao: 'Criação do diagrama entidade-relacionamento de um sistema fictício.', link: '#' },
-        { titulo: 'Protótipo de Interface', descricao: 'Wireframe de um sistema web com foco em usabilidade.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Programação de APP e DS', descricao: 'Fizemos um projeto pra BP Promotora de crédito. O projeto consistia em fazer uma Gateway de Pagamentos, onde ele aplicava regras de negócio para processar transações financeiras de forma segura e eficiente. Habilidades desenvolvidas: H1H4H6.', link: 'https://github.com/ArthurMacucci/RinhaSenai2026FullStack/tree/main/participants/pasky' }
       ]
     },
     {
-      titulo: 'Programação', genero: 'ACTION / CODE', missao: 'Construir programas com estruturas de dados e funções.', cor: 'var(--neon-cyan)',
+      titulo: 'Internet das Coisas', genero: 'ACTION / CODE', missao: 'Construir programas com estruturas de dados e funções.', cor: 'var(--neon-cyan)',
       atividades: [
-        { titulo: 'Mini-Jogo em JavaScript', descricao: 'Desenvolvimento de um jogo simples usando Canvas e eventos de teclado.', link: '#' },
-        { titulo: 'Manipulação de Listas', descricao: 'Exercícios práticos com arrays e funções de ordenação.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Semáforo no Tinkercad', descricao: 'Fizemos um semáforo usando o arduino UNO R3 no Tinkercad.', link: 'https://www.tinkercad.com/things/2LbIguBprRk-daring-gaaris-gogo/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard' },
+        { titulo: 'Lógica Toggle no Tinkercad', descricao: 'Fizemos um circuito de lógica toggle no Tinkercad.', link: 'https://www.tinkercad.com/login?next=%2Fthings%2FhIVilKphC0d-brilliant-blad%2Feditel%3FreturnTo%3Dhttps%253A%252F%252Fwww.tinkercad.com%252Fdashboard' },
+        { titulo: 'Acender LED no Tinkercad', descricao: 'Fizemos um circuito para acender um LED no Tinkercad.', link: 'https://www.tinkercad.com/login?next=%2Fthings%2FgXwxSfyyxkb-funky-rottis-uusam%2Feditel%3FreturnTo%3Dhttps%253A%252F%252Fwww.tinkercad.com%252Fdashboard' }
       ]
     }
   ],
@@ -4139,45 +4170,34 @@ const materiasPorTrimestre = {
     {
       titulo: 'Línguas', genero: 'RPG DE DIÁLOGO', missao: 'Consolidar produção textual voltada à comunicação profissional.', cor: 'var(--neon-cyan)',
       atividades: [
-        { titulo: 'Carta de Apresentação', descricao: 'Redação de um texto formal para candidatura a estágio.', link: '#' },
-        { titulo: 'Apresentação Final', descricao: 'Exposição oral do projeto integrador do ano.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Narrativa Secos e Molhados', descricao: 'Fizemos um site que apresenta uma narrativa fictícia usando referências ao álbum "Secos e Molhados". Habilidades desenvolvidas: C3H15.', link: 'https://dossie1973.netlify.app/' },
+        { titulo: 'Nota Redação', descricao: 'Nota da redação sobre o tema "Os desafios para o desenvolvimento da leitura crítica em uma sociedade marcada pelo consumo acelerado de informações." Habilidades desenvolvidas: C4H22.', link: 'https://docs.google.com/document/d/1LnTS72k1IkuvlLIY549qda5TZK9JwaXJvRSZRKsllGo/edit?usp=sharing' }
       ]
     },
     {
       titulo: 'Matemática', genero: 'PUZZLE LÓGICO', missao: 'Integrar estatística e lógica na resolução de problemas reais.', cor: 'var(--neon-gold)',
       atividades: [
-        { titulo: 'Projeto de Estatística', descricao: 'Coleta e análise de dados sobre um tema escolhido pela turma.', link: '#' },
-        { titulo: 'Revisão Geral', descricao: 'Simulado final cobrindo os principais conteúdos do ano.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Apresentação Projeto Ciclos Trigonométricos', descricao: 'Realizamos uma apresentação sobre o projeto dos ciclos trigonométricos, explorando suas aplicações, propriedades e processos da construção da maquete. Habilidades desenvolvidas: C2H5H16.', link: 'https://docs.google.com/presentation/d/1KBjz16P5DwV2cZMFGZKyG3hHYAXDWaaeicC01wv6vxE/edit' }
       ]
     },
     {
       titulo: 'Natureza', genero: 'EXPLORAÇÃO', missao: 'Conectar ciência e tecnologia em um projeto investigativo.', cor: 'var(--neon-green)',
       atividades: [
-        { titulo: 'Feira de Ciências', descricao: 'Montagem e apresentação de um projeto científico autoral.', link: '#' },
-        { titulo: 'Sustentabilidade em Foco', descricao: 'Proposta de solução para um problema ambiental local.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Atividade Ciclos Biogeoquímicos', descricao: 'Fizemos uma atividade sobre os ciclos biogeoquímicos, explorando como os elementos químicos se movem através dos ecossistemas e os impactos ambientais e sociais que isso gera. Habilidades desenvolvidas: H4H11H24.', link: 'https://www.canva.com/design/DAHTYx35L14/iMNqOVFzQ72VhBkmFNq51w/edit?utm_content=DAHTYx35L14&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton' },
+        { titulo: 'Infográfico Magnetismo', descricao: 'Fizemos um infográfico sobre o magnetismo, explorando suas propriedades e aplicações em diferentes contextos no mundo todo. Habilidades desenvolvidas: H26H27H28.', link: 'https://www.canva.com/design/DAHbw4XwP6g/U5GoI13GvF6lP7bnIpZb8g/edit' },
+        { titulo: 'E-Book Óleos Essenciais', descricao: 'Fizemos um e-book sobre óleos essenciais, explorando suas propriedades e aplicações em diferentes contextos. Habilidades desenvolvidas: H12H24H25.', link: 'https://ebook-laranja.netlify.app/' }
       ]
     },
     {
       titulo: 'Humanas', genero: 'LORE & HISTÓRIA', missao: 'Refletir sobre cidadania, mercado de trabalho e sociedade atual.', cor: 'var(--neon-magenta)',
       atividades: [
-        { titulo: 'Projeto de Cidadania', descricao: 'Proposta de ação social para a comunidade escolar.', link: '#' },
-        { titulo: 'História Contemporânea', descricao: 'Seminário sobre um evento histórico recente e seus impactos.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
+        { titulo: 'Apresentação Guerra Fria', descricao: 'Fizemos uma apresentação em formato de site sobre a Guerra Fria, explorando os principais eventos e suas consequências, comparando os EUA com a União Soviética. Habilidades desenvolvidas: H28H30H32H39.', link: 'https://guerrafriahumanas.netlify.app/' },
+        { titulo: 'Pesquisa Governos Brasileiros (1945-1964)', descricao: 'Fizemos uma pesquisa sobre os governos brasileiros no período de 1945 a 1964, analisando suas políticas e impactos na sociedade.', link: 'https://docs.google.com/document/d/1x6WRsjBDq37R8iZK0JJ70s6qrosu4ImXzY4xIIy-MX8/edit?usp=sharing' },
+        { titulo: 'Júri Simulado Getúlio Vargas', descricao: 'Fizemos um júri simulado sobre Getúlio Vargas, analisando seu impacto na história brasileira.', link: 'https://docs.google.com/document/d/1DXMN2z-4lpjDX282mw7GK2iKT_Y6Xpo9nUSxqRVw0pg/edit?usp=sharing' }
       ]
     },
     {
-      titulo: 'Desenvolvimento de Sistemas', genero: 'BUILDER / ARQUITETURA', missao: 'Integrar todas as camadas de um sistema em um projeto final.', cor: 'var(--neon-blue)',
-      atividades: [
-        { titulo: 'Sistema Integrador', descricao: 'Documentação completa de um sistema, do banco à interface.', link: '#' },
-        { titulo: 'Testes e Validação', descricao: 'Plano de testes funcionais para o projeto final.', link: '#' },
-        { titulo: 'Atividade 3', descricao: 'Descreva aqui a terceira atividade desta matéria.', link: '#' }
-      ]
-    },
-    {
-      titulo: 'Programação', genero: 'ACTION / CODE', missao: 'Entregar um projeto de programação completo e funcional.', cor: 'var(--neon-cyan)',
+      titulo: 'Técnico', genero: 'ACTION / CODE', missao: 'Entregar um projeto de programação completo e funcional.', cor: 'var(--neon-cyan)',
       atividades: [
         { titulo: 'API com Node.js', descricao: 'Criação de uma API REST básica para manipulação de dados.', link: '#' },
         { titulo: 'Projeto Final de Código', descricao: 'Aplicação completa reunindo os conhecimentos do ano.', link: '#' },
